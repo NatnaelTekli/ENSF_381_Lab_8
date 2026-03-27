@@ -23,4 +23,4 @@ yarn-debug.log*
 yarn-error.log*
 
 # ignore backend model file
-backend/src/*.pkl
+backend/src/random_forest_model.pkl
