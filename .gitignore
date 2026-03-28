@@ -24,3 +24,6 @@ yarn-error.log*
 
 # ignore backend model file
 backend/src/random_forest_model.pkl
+
+# virtual environment
+backend/.venv
